@@ -1,0 +1,13 @@
+﻿{
+  "$GMScript":"v1",
+  "%Name":"scp_map_asdw_to_arrows",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scp_map_asdw_to_arrows",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

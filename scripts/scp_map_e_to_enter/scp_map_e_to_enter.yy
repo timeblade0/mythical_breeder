@@ -1,0 +1,13 @@
+﻿{
+  "$GMScript":"v1",
+  "%Name":"scp_map_e_to_enter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scp_map_e_to_enter",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

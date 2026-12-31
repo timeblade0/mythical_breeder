@@ -1,0 +1,12 @@
+xoff=0
+yoff=0
+mouse_first=true
+evolved = 0
+imported = 0
+experience = 0
+experiencemax = 0
+set = 0
+unit_speed = 0
+name = ""
+sell = 0
+breed_string = ""

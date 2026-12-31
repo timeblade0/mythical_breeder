@@ -1,0 +1,66 @@
+function scp_breed_list() {
+	//breed list - all counters are global (GM8 variables were global by default)
+
+	//Gender
+	global.drakeM=0;global.drakeF=0;
+	global.thunder_drakeM=0;global.thunder_drakeF=0;
+	global.fire_drakeM=0;global.fire_drakeF=0;
+	global.water_drakeM=0;global.water_drakeF=0;
+	global.earth_drakeM=0;global.earth_drakeF=0;
+	global.horseM=0;global.horseF=0;
+	global.birdM=0;global.birdF=0;
+	global.thunder_birdM=0;global.thunder_birdF=0;
+	global.pegasusM=0;global.pegasusF=0;
+	global.lionM=0;global.lionF=0;
+	global.griffenM=0;global.griffenF=0;
+	global.humanM=0;global.humanF=0;
+	global.centaurM=0;global.centaurF=0;
+	global.batM=0;global.batF=0;
+	global.flyM=0;global.flyF=0;
+	global.dragonflyM=0;global.dragonflyF=0;
+	global.bigfootM=0;global.bigfootF=0;
+	global.wolfM=0;global.wolfF=0;
+	global.werewolfM=0;global.werewolfF=0;
+	global.fairyF=0;global.fairyM=0;
+	global.fairy_dragonM=0;global.fairy_dragonF=0;
+	global.harpyM=0;global.harpyF=0;
+	global.bullM=0;global.cowF=0;
+	global.minotaurM=0;global.minotaurF=0;
+	global.spiderM=0;global.spiderF=0;
+	global.lizardM=0;global.lizardF=0;
+	global.phoenixM=0;global.phoenixF=0;
+	global.crawlerM=0;global.crawlerF=0;
+	global.snakeM=0;global.snakeF=0;
+	global.ice_birdM=0;global.ice_birdF=0;
+	global.fishM=0;global.fishF=0;
+	global.octopusM=0;global.octopusF=0;
+	global.armaiceM=0;global.armaiceF=0;
+	global.mermanM=0;global.mermaidF=0;
+	global.seahorseM=0;global.seahorseF=0;
+
+	//Genderless
+	global.skeleton=0;
+	global.zombie=0;
+	global.ghost=0;
+	global.wraith=0;
+	global.vampire=0;
+	global.bone_dragon=0;
+	global.ghost_dragon=0;
+	global.zombie_dragon=0;
+	global.gazer=0;
+	global.thunder_elemental=0;
+	global.fire_elemental=0;
+	global.earth_elemental=0;
+	global.air_elemental=0;
+	global.water_elemental=0;
+	global.magma_elemental=0;
+	global.mud_elemental=0;
+	global.ice_elemental=0;
+	global.magic_elemental=0;
+	global.psy_elemental=0;
+	global.shadow=0;
+	global.black_drake=0;
+	global.genie=0;
+	global.bone_spider=0;
+	global.doppleganger=0;
+}

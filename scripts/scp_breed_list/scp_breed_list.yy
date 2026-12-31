@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scp_breed_list",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scp_breed_list",
+  "parent":{
+    "name":"Breed",
+    "path":"folders/Scripts/Breed.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

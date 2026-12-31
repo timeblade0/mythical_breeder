@@ -1,0 +1,13 @@
+﻿{
+  "$GMScript":"v1",
+  "%Name":"scp_buy_creature_btn_clicked",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scp_buy_creature_btn_clicked",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,1 @@
+other.experience = 0;

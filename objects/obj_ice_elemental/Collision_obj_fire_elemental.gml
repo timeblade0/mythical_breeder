@@ -1,0 +1,5 @@
+//fuse - water elemental
+with(other){instance_destroy();}
+instance_destroy();
+instance_create_depth(x, y, 0, obj_water_elemental);
+scp_make_side_message("Ice + Fire Elementals = Water Elemental");

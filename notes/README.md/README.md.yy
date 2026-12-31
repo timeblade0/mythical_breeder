@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"README.md",
+  "name":"README.md",
+  "parent":{
+    "name":"Notes",
+    "path":"folders/Notes.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
